@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>ตัวอย่างการใช้งาน jQuery</title>
+    <!-- 1. ดึง jQuery จาก CDN -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+    <h1 id="title">สวัสดีครับ!</h1>
+    <button id="btn-change">เปลี่ยนข้อความ</button>
+    <button id="btn-fade">ซ่อน/แสดง</button>
+
+    <script>
+        $(document).ready(function(){
+            
+         
+            $("#btn-change").click(function(){
+                $("#title").text("jQuery ทำงานแล้ว");
+            });
+
+          
+            $("#btn-fade").click(function(){
+                $("#title").fadeToggle();
+            });
+
+        });
+    </script>
+</body>
+</html>
+
+<script src="js/jquery.min.js"></script>
